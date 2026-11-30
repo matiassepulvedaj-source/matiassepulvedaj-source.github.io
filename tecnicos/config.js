@@ -1,0 +1,1 @@
+window.OS_CONFIG = { url: 'https://tibbtbuppwrxnlytbfun.supabase.co', key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRpYmJ0YnVwcHdyeG5seXRiZnVuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYwNTMwMjYsImV4cCI6MjExMTYyOTAyNn0.vi0SXmoHkdf8tzUjswi2byXIpzqx7g9bWvsq3fyHB10' };
