@@ -1347,6 +1347,124 @@
       @media (max-width: 759px) { .vk-fdband__in { grid-template-columns: 1fr; } .vk-fdband__num { display: none; } }
       #nosotros .x-story__text p { margin: 0; max-width: 60ch; }
       @media (min-width: 900px) { .x-story__body { grid-template-columns: 1fr; } }
+
+      /* ===== Rediseño dic 2026: más vendedor ===== */
+      :root { --vk-r: 14px; --vk-cta: #bf5220; --vk-cta2: #a3451b; }
+      /* portada */
+      .x-hero h1 { font-size: clamp(44px, 7.4vw, 116px); max-width: 12ch; }
+      .x-hero h1 em { font-style: normal; color: var(--v-orange); display: inline; font-size: inherit; letter-spacing: inherit; font-family: inherit; font-weight: inherit; margin: 0; }
+      .x-hero__copy > * { animation: vk-up .8s cubic-bezier(.22,1,.36,1) both; }
+      .x-hero__copy > :nth-child(2) { animation-delay: .08s; } .x-hero__copy > :nth-child(3) { animation-delay: .16s; }
+      .x-hero__copy > :nth-child(4) { animation-delay: .24s; } .x-hero__copy > :nth-child(5) { animation-delay: .32s; }
+      @keyframes vk-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+      .x-app .x-hero a.x-btn.vk-cta { background: var(--vk-cta); border-color: var(--vk-cta); color: #fff; min-height: 58px; padding: 0 34px; font-size: 13px; letter-spacing: .16em; box-shadow: 0 10px 30px -10px rgba(191,82,32,.7); border-radius: 4px; }
+      .x-app .x-hero a.x-btn.vk-cta:hover { background: var(--vk-cta2); border-color: var(--vk-cta2); color: #fff; }
+      .x-app .x-hero a.x-btn.vk-cta span { transition: transform .25s; }
+      .x-app .x-hero a.x-btn.vk-cta:hover span { transform: translateX(4px); }
+      .x-app .x-hero .x-btn--ghost { min-height: 58px; border-radius: 4px; background: rgba(10,10,9,.28); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+      .vk-trust { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+      .vk-trust li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 13px; border: 1px solid rgba(255,255,255,.26); border-radius: 999px; background: rgba(10,10,9,.42); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #f4efe6; font-size: 12.5px; font-weight: 500; line-height: 1.2; }
+      .vk-trust svg { width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: var(--v-orange); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      /* destacado en portada (solo pantallas anchas) */
+      .vk-hpick { display: none; }
+      @media (min-width: 1100px) {
+        .x-hero__copy { max-width: 1440px; padding-right: calc(var(--v-gut) + 330px); }
+        .vk-hpick:not([hidden]) { display: block; position: absolute; z-index: 3; right: var(--v-gut); bottom: clamp(40px, 8vh, 96px); width: 290px; animation: vk-up .9s .4s cubic-bezier(.22,1,.36,1) both; }
+        .vk-hpick::before { content: "Destacado"; display: inline-block; margin: 0 0 10px; padding: 5px 10px; border-radius: 999px; background: var(--v-orange); color: #121211; font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+        /* aislar la tarjeta de los estilos de texto de la portada */
+        .x-app .x-hero .vk-hpick .x-pc { color: var(--v-ink); text-shadow: none; }
+        .x-app .x-hero .vk-hpick .x-pc__name { color: var(--v-ink); }
+        .x-app .x-hero .vk-hpick p { margin: 0; max-width: none; font-size: 10px; text-shadow: none; }
+        .x-app .x-hero .vk-hpick .x-pc__av--ok { color: var(--v-olive); }
+        .vk-hpick .x-pc { box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); }
+        .vk-hpick .x-pc .x-card__media { aspect-ratio: 1 / 1; }
+      }
+
+      /* Founders 001 / destacados */
+      .vk-feat { position: relative; overflow: hidden; background: var(--v-ink); color: #fff; padding: clamp(52px, 7vw, 96px) 0 clamp(52px, 6vw, 88px); scroll-margin-top: var(--v-bar); }
+      .vk-feat__num { position: absolute; right: -1vw; top: -.08em; font-family: var(--x-display); font-stretch: 125%; font-weight: 900; font-size: clamp(150px, 26vw, 400px); line-height: .8; color: transparent; -webkit-text-stroke: 1px rgba(217,98,43,.42); pointer-events: none; user-select: none; }
+      .vk-feat .x-wrap { position: relative; }
+      .vk-feat__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 40px; margin-bottom: clamp(26px, 3.5vw, 44px); }
+      .vk-feat .x-eyebrow { color: #e8dcc4; margin: 0 0 10px; }
+      .vk-feat h2 { margin: 0; font-family: var(--x-display); font-stretch: 125%; font-weight: 900; font-size: clamp(46px, 7vw, 100px); line-height: .86; text-transform: uppercase; letter-spacing: -.01em; }
+      .vk-feat h2 em { font-style: normal; color: var(--v-orange); }
+      .vk-feat__side { max-width: 400px; }
+      .vk-feat__side p { margin: 0 0 12px; color: #cfc8bb; font-size: 15px; line-height: 1.55; }
+      .vk-feat__side b { color: #fff; font-weight: 600; }
+      .vk-feat__all { display: inline-flex; gap: 8px; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; padding-bottom: 4px; border-bottom: 2px solid var(--v-orange); }
+      .vk-feat__all:hover { color: var(--v-orange); }
+      .vk-feat__rail { display: grid; grid-auto-flow: column; grid-auto-columns: 68%; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(var(--v-gut) * -1); padding: 4px var(--v-gut) 10px; scroll-padding: 0 var(--v-gut); scrollbar-width: none; }
+      .vk-feat__rail::-webkit-scrollbar { display: none; }
+      .vk-feat__rail > * { scroll-snap-align: start; }
+      @media (min-width: 600px) { .vk-feat__rail { grid-auto-columns: 42%; } }
+      @media (min-width: 960px) { .vk-feat__rail { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; margin: 0; padding: 0; gap: 20px; } }
+      .x-app .vk-feat :focus-visible { outline-color: var(--v-orange); }
+
+      /* tarjetas de producto */
+      .x-pc { display: flex; flex-direction: column; color: var(--v-ink); background: #fff; border: 1px solid rgba(18,18,17,.08); border-radius: var(--vk-r); overflow: hidden; transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s; }
+      .vk-feat .x-pc { border-color: transparent; }
+      .x-pc__media { overflow: hidden; }
+      .x-pc .x-card__media { border-radius: 0; overflow: hidden; background: #ece7de; }
+      .x-pc .x-card__media img { transition: transform .9s cubic-bezier(.22,1,.36,1), opacity .45s; }
+      @media (hover: hover) and (min-width: 760px) {
+        .x-pc:hover { transform: translateY(-4px); box-shadow: 0 22px 44px -22px rgba(18,18,17,.45); }
+        .x-pc:hover .x-card__media img { transform: scale(1.05); }
+        .x-app .x-pc__quick { opacity: 1; transform: none; left: 12px; right: 12px; bottom: 12px; min-height: 46px; border-radius: 10px; background: rgba(18,18,17,.9); color: #fff; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+        .x-app .x-pc__quick:hover { background: var(--vk-cta); color: #fff; }
+      }
+      @media (hover: none), (max-width: 759px) {
+        .x-app .x-pc__quick { margin: 10px 10px 0; width: calc(100% - 20px); min-height: 42px; border: 0; border-radius: 9px; background: var(--v-ink); color: #fff; font-size: 10.5px; font-weight: 700; letter-spacing: .1em; }
+        .x-app .x-pc__quick:active { background: var(--vk-cta); }
+      }
+      .x-pc .x-card__body { padding: 14px 14px 16px; gap: 6px; flex: 1; }
+      .x-app .x-pc__name { color: var(--v-ink); font-size: 13.5px; letter-spacing: .08em; }
+      .x-pc .x-price { font-family: var(--x-display); font-stretch: 110%; font-size: 20px; font-weight: 800; color: var(--v-ink); letter-spacing: 0; }
+      .x-tags { top: 12px; left: 12px; }
+      .x-tag { border-radius: 6px; font-weight: 700; }
+      .x-tag--soon { background: #fbf9f5; border-color: #fbf9f5; color: var(--v-ink); }
+      .x-tag.vk-tag-fd { background: var(--v-ink); border-color: var(--v-ink); color: #fff; }
+      .x-tag.vk-tag-fd b { color: var(--v-orange); font-weight: 800; }
+      .vk-qvbtn { box-shadow: 0 4px 14px -6px rgba(0,0,0,.35); }
+      @media (max-width: 759px) {
+        .x-pc { border-radius: 12px; }
+        .x-pc .x-card__body { padding: 12px 10px 14px; }
+        .x-app .x-pc__name { font-size: 12.5px; }
+        .x-pc .x-price { font-size: 18px; }
+        .x-tags { top: 8px; left: 8px; }
+        .vk-qvbtn { top: 8px; right: 8px; width: 36px; height: 36px; }
+      }
+      /* catálogo más cerca de los destacados */
+      .x-catalog { padding-top: clamp(44px, 6vw, 88px); }
+      .vk-topo { height: clamp(32px, 4vw, 56px); }
+      .x-trust { margin-top: clamp(28px, 4vw, 48px); }
+
+      /* barra fija de compra en celular */
+      .vk-mbar { display: none; }
+      @media (max-width: 759px) {
+        .vk-mbar:not([hidden]) { display: flex; position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 45; align-items: center; gap: 10px; padding: 8px 8px 8px 16px; border-radius: 14px; background: rgba(18,18,17,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: #fff; box-shadow: 0 14px 34px -12px rgba(0,0,0,.55); animation: vk-up .35s ease both; }
+        .vk-mbar__txt { flex: 1; min-width: 0; font-size: 12px; line-height: 1.25; color: #e8dcc4; }
+        .x-app .vk-mbar__btn { flex: 0 0 auto; min-height: 44px; padding: 0 18px; border: 0; border-radius: 10px; background: var(--vk-cta); color: #fff; font: inherit; font-size: 11.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; }
+        .x-app.vk-mbar-on .x-wa { bottom: calc(82px + env(safe-area-inset-bottom)); }
+        .x-app.vk-mbar-on #foot { padding-bottom: 76px; }
+        .x-hero h1 { font-size: clamp(42px, 12.4vw, 62px); }
+        .x-hero p#heroSub { font-size: 15.5px; margin-bottom: 22px; }
+        .x-app .x-hero a.x-btn.vk-cta, .x-app .x-hero .x-btn--ghost { min-height: 54px; }
+        .x-hero__ctas .x-btn.vk-cta { flex: 1.35 1 0; }
+        .x-app .x-hero a.x-btn.vk-cta { padding: 0 14px; font-size: 12px; letter-spacing: .12em; white-space: nowrap; }
+        .x-app .x-hero .x-hero__ctas .x-btn--ghost { white-space: nowrap; }
+        .vk-hide-m, .vk-trust li.vk-hide-m { display: none; }
+        .vk-trust { margin-top: 16px; gap: 6px; }
+        .vk-trust li { padding: 6px 10px; font-size: 11.5px; gap: 6px; }
+        .vk-trust svg { width: 14px; height: 14px; }
+        .vk-feat__num { font-size: 170px; top: 8px; right: -12px; }
+        .vk-feat__side p { font-size: 14px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .x-hero__copy > *, .vk-hpick:not([hidden]), .vk-mbar:not([hidden]) { animation: none !important; }
+        .x-pc, .x-pc .x-card__media img { transition: none !important; }
+        .x-pc:hover { transform: none; }
+        .x-pc:hover .x-card__media img { transform: none; }
+      }
     </style>
   </head>
   <body>
@@ -1391,31 +1509,39 @@
           </picture>
           <video id="heroVideoDef" data-failed="1" muted loop playsinline preload="none" aria-hidden="true" hidden></video>
           <div class="x-hero__copy">
-            <img class="x-hero__logo" src="logo-volkarra-claro-480.png" alt="" width="230" height="117" aria-hidden="true" />
-            <p class="x-eyebrow">Volkarra · 38°S 72°W</p>
-            <h1 id="heroTitle">Nacida en La Araucanía</h1>
-            <p id="heroSub">Ropa outdoor para explorar volcanes, bosques de araucarias y senderos del sur de Chile. Hecha para moverse.</p>
-            <div class="x-hero__ctas"><a class="x-btn" href="#/coleccion">Explorar colección</a><a class="x-btn x-btn--ghost" href="#/founders">Founders 001</a></div>
+            <p class="x-eyebrow">Nacida en La Araucanía · 38°S</p>
+            <h1 id="heroTitle">Ropa que aguanta <em>el sur</em></h1>
+            <p id="heroSub">Polerones, poleras y accesorios probados en volcanes y bosques de araucarias. Diseñados en Victoria, despachados a todo Chile.</p>
+            <div class="x-hero__ctas"><a class="x-btn vk-cta" href="#/coleccion">Comprar ahora <span aria-hidden="true">→</span></a><a class="x-btn x-btn--ghost" href="#/founders"><span class="vk-hide-m">Ver</span>Founders 001</a></div>
+            <!-- chips de confianza (datos ya publicados en la tienda) -->
+            <ul class="vk-trust" aria-label="Por qué comprar en Volkarra">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg><span id="vkShipChip">Envío gratis desde $49.990</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/></svg>10 días para arrepentirte</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg>Pago por transferencia</li>
+              <li class="vk-hide-m"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 8l4 6 3-4 6 10z"/></svg>Hecho en La Araucanía</li>
+            </ul>
           </div>
-          <a class="x-hero__fd" href="#/founders">
-            <span class="x-hero__fdnum" aria-hidden="true">001</span>
-            <span><b>Founders 001</b><small>Edición limitada y numerada</small></span>
-            <span class="x-hero__fdgo" aria-hidden="true">→</span>
-          </a>
+          <!-- producto destacado (escritorio), se llena con productCard -->
+          <aside class="vk-hpick" id="vkHeroPick" aria-label="Producto destacado" hidden></aside>
         </section>
 
         <section class="x-bn" id="banners" aria-roledescription="carrusel" aria-label="Novedades" hidden></section>
 
         <!-- Founders 001: banda corta (antes editorial largo) -->
-        <section class="vk-fdband" id="founders" aria-labelledby="foundersH">
-          <div class="x-wrap vk-fdband__in">
-            <span class="vk-fdband__num" aria-hidden="true">001</span>
-            <div class="vk-fdband__txt">
-              <p class="x-eyebrow">Colección de lanzamiento</p>
-              <h2 id="foundersH">Founders <em>001</em></h2>
-              <p>Cápsula limitada y numerada, pensada en los senderos de La Araucanía.</p>
+        <section class="vk-feat" id="founders" aria-labelledby="foundersH">
+          <span class="vk-feat__num" aria-hidden="true">001</span>
+          <div class="x-wrap">
+            <div class="vk-feat__head vk-rev">
+              <div>
+                <p class="x-eyebrow">Destacados · Lanzamiento</p>
+                <h2 id="foundersH">Founders <em>001</em></h2>
+              </div>
+              <div class="vk-feat__side">
+                <p><b>Edición limitada y numerada.</b> La primera cápsula Volkarra, pensada en los senderos de La Araucanía.</p>
+                <a class="vk-feat__all" href="#/coleccion">Ver todo el catálogo <span aria-hidden="true">→</span></a>
+              </div>
             </div>
-            <a class="x-btn" href="#/coleccion">Ver colección</a>
+            <div class="vk-feat__rail" id="vkFeat" role="list" aria-label="Productos destacados"></div>
           </div>
         </section>
 
@@ -1423,7 +1549,7 @@
         <section class="x-sec x-catalog" id="coleccion" aria-labelledby="catH">
           <span id="catalogo" class="x-anchor" aria-hidden="true"></span>
           <div class="x-wrap">
-            <div class="x-sec__head">
+            <div class="x-sec__head vk-rev">
               <div>
                 <p class="x-eyebrow">Tienda Volkarra</p>
                 <h2 class="x-h" id="catH">Catálogo</h2>
@@ -1906,6 +2032,11 @@
         <div class="x-dbody" id="cartBody"></div>
         <div class="x-dfoot" id="cartFoot"></div>
       </aside>
+      <!-- barra de compra fija (solo celular) -->
+      <div class="vk-mbar" id="vkMbar" hidden>
+        <span class="vk-mbar__txt" id="vkMbarTxt">Envío gratis desde $49.990</span>
+        <button class="vk-mbar__btn" id="vkMbarBtn" type="button">Ver colección</button>
+      </div>
       <div class="x-modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Detalle">
         <div class="x-modal__box" id="modalBox"></div>
       </div>
@@ -4225,6 +4356,84 @@ loadReviews();
   const _renderGrid = renderGrid;
   renderGrid = function () { _renderGrid.apply(this, arguments); show(cur); };
   if (S.loaded) show(cur);
+})();
+// ===== Rediseño dic 2026: destacados, etiqueta Founders y barra móvil =====
+(function vkRedesign() {
+  // etiqueta "Founders 001" en las tarjetas Founders disponibles (envuelve productCard sin cambiar su contrato)
+  const _pc = productCard;
+  productCard = function (p) {
+    const card = _pc(p);
+    try {
+      if (card && isFounders(p) && canBuy(p)) {
+        const media = card.querySelector('.x-card__media');
+        let tags = media && media.querySelector('.x-tags');
+        if (media && !tags) { tags = h('span', { class: 'x-tags' }); media.append(tags); }
+        if (tags) tags.prepend(h('span', { class: 'x-tag vk-tag-fd' }, 'Founders ', h('b', { text: '001' })));
+      }
+    } catch (e) {}
+    return card;
+  };
+  // destacados: piezas Founders disponibles (si no hay, las primeras disponibles); no es "lo más vendido"
+  function featList() {
+    const buy = S.products.filter(canBuy);
+    const fd = buy.filter(isFounders);
+    return (fd.length ? fd : buy).slice(0, 4);
+  }
+  function renderFeat() {
+    const rail = $('#vkFeat'), pick = $('#vkHeroPick');
+    const list = featList();
+    if (rail) {
+      rail.textContent = '';
+      list.forEach((p) => { const c = productCard(p); if (c) { c.setAttribute('role', 'listitem'); rail.append(c); } });
+      fadeObserve([...rail.children]);
+    }
+    if (pick) {
+      pick.textContent = '';
+      const c = list[0] ? productCard(list[0]) : null;
+      if (c) pick.append(c);
+      pick.hidden = !c;
+    }
+  }
+  const _rg = renderGrid;
+  renderGrid = function () { _rg.apply(this, arguments); try { renderFeat(); } catch (e) {} };
+  if (S.loaded) renderFeat();
+
+  // textos de envío gratis según ajustes reales
+  function shipSync() {
+    const fs = freeShip();
+    const t = fs ? 'Envío gratis desde ' + clp(fs) : 'Envíos a todo Chile';
+    const chip = $('#vkShipChip'); if (chip) chip.textContent = t;
+    const mt = $('#vkMbarTxt'); if (mt) mt.textContent = t;
+  }
+  const _ae = applyExtras;
+  applyExtras = function () { _ae.apply(this, arguments); try { shipSync(); } catch (e) {} };
+  if (S.settings && Object.keys(S.settings).length) shipSync();
+
+  // barra fija en celular: "Ver colección" o "Ver carrito"
+  const bar = $('#vkMbar'), btn = $('#vkMbarBtn'), app = $('#top'), hero = $('.x-hero'), grid = $('#grid');
+  if (!bar || !btn || !hero || !grid || !('IntersectionObserver' in window)) return;
+  let pastHero = false, gridIn = false;
+  function sync() {
+    const n = cartCount();
+    const shop = !$('#viewShop').hidden;
+    const locked = document.body.style.overflow === 'hidden';
+    const on = isPhone() && shop && !locked && pastHero && (n > 0 || !gridIn);
+    btn.textContent = n > 0 ? 'Ver carrito · ' + n : 'Ver colección';
+    bar.hidden = !on;
+    app.classList.toggle('vk-mbar-on', on);
+  }
+  btn.addEventListener('click', () => {
+    if (cartCount() > 0) openDrawer();
+    else location.hash = '#/coleccion';
+  });
+  new IntersectionObserver((es) => { es.forEach((e) => { pastHero = !e.isIntersecting; }); sync(); }, { rootMargin: '-35% 0px 0px 0px' }).observe(hero);
+  new IntersectionObserver((es) => { es.forEach((e) => { gridIn = e.isIntersecting; }); sync(); }).observe(grid);
+  const cc = $('#cartCount');
+  if (cc) new MutationObserver(sync).observe(cc, { childList: true, characterData: true, subtree: true, attributes: true });
+  new MutationObserver(sync).observe(document.body, { attributes: true, attributeFilter: ['style'] });
+  addEventListener('hashchange', () => setTimeout(sync, 0));
+  addEventListener('resize', sync, { passive: true });
+  sync();
 })();
 })();
 // sandbox sin allow-forms: submit sintético
