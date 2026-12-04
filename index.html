@@ -1327,6 +1327,26 @@
         .vk-strip .x-marquee__track { animation: none; }
         .vk-qvbtn, .vk-pin::before { transition: none; }
       }
+      /* inicio corto: banda Founders, historia y contacto compactos */
+      .vk-fdband { background: var(--v-ink); color: #fff; scroll-margin-top: var(--v-bar); }
+      .vk-fdband__in { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: center; padding-top: 28px; padding-bottom: 28px; }
+      .vk-fdband__num { grid-row: span 2; font-family: var(--x-display); font-stretch: 125%; font-weight: 900; font-size: clamp(48px, 9vw, 88px); line-height: .9; color: transparent; -webkit-text-stroke: 1px var(--v-orange); }
+      .vk-fdband .x-eyebrow { color: #e8dcc4; margin: 0 0 4px; }
+      .vk-fdband h2 { margin: 0; font-family: var(--x-display); font-stretch: 125%; font-weight: 900; font-size: clamp(26px, 4vw, 44px); line-height: 1; text-transform: uppercase; }
+      .vk-fdband h2 em { font-style: normal; color: var(--v-orange); }
+      .vk-fdband__txt p:last-child { margin: 6px 0 0; color: #cfc8bb; font-size: 15px; max-width: 46ch; }
+      .vk-fdband .x-btn { grid-column: 1 / -1; justify-self: start; background: #fff; border-color: #fff; color: #0e0e0e; }
+      .vk-fdband .x-btn:hover { background: var(--v-orange); border-color: var(--v-orange); color: #fff; }
+      .x-app .vk-fdband :focus-visible { outline-color: var(--v-orange); }
+      @media (min-width: 760px) { .vk-fdband__in { grid-template-columns: auto 1fr auto; padding-top: 36px; padding-bottom: 36px; } .vk-fdband__num { grid-row: auto; } .vk-fdband .x-btn { grid-column: auto; justify-self: end; } }
+      .x-story__hero { min-height: min(56vh, 520px); }
+      .x-story__body { padding-top: clamp(36px, 5vw, 64px); padding-bottom: clamp(40px, 5vw, 72px); }
+      .vk-newsh { margin: 0 0 6px; font-family: var(--x-display); font-stretch: 115%; font-size: 20px; text-transform: uppercase; letter-spacing: .04em; }
+      /* la banda Founders ya está bajo la portada: sin tarjeta repetida */
+      .x-hero__fd { display: none !important; }
+      @media (max-width: 759px) { .vk-fdband__in { grid-template-columns: 1fr; } .vk-fdband__num { display: none; } }
+      #nosotros .x-story__text p { margin: 0; max-width: 60ch; }
+      @media (min-width: 900px) { .x-story__body { grid-template-columns: 1fr; } }
     </style>
   </head>
   <body>
@@ -1386,97 +1406,17 @@
 
         <section class="x-bn" id="banners" aria-roledescription="carrusel" aria-label="Novedades" hidden></section>
 
-        <section class="x-strip" aria-label="Founders 001">
-          <div class="x-marquee" aria-hidden="true"><div class="x-marquee__track"><span>Founders 001</span><span>Edición limitada y numerada</span><span>Envíos a todo Chile</span><span>Nacida en La Araucanía</span><span>10 días para arrepentirte</span><span>Founders 001</span><span>Edición limitada y numerada</span><span>Envíos a todo Chile</span><span>Nacida en La Araucanía</span><span>10 días para arrepentirte</span></div></div>
-        </section>
-
-        <section class="x-fd" id="founders" aria-labelledby="foundersH">
-          <div class="x-wrap x-fd__intro">
-            <div>
+        <!-- Founders 001: banda corta (antes editorial largo) -->
+        <section class="vk-fdband" id="founders" aria-labelledby="foundersH">
+          <div class="x-wrap vk-fdband__in">
+            <span class="vk-fdband__num" aria-hidden="true">001</span>
+            <div class="vk-fdband__txt">
               <p class="x-eyebrow">Colección de lanzamiento</p>
               <h2 id="foundersH">Founders <em>001</em></h2>
+              <p>Cápsula limitada y numerada, pensada en los senderos de La Araucanía.</p>
             </div>
-            <div class="x-fd__lead">
-              <p>La primera colección de Volkarra. Una cápsula corta, limitada y numerada, pensada en los senderos de La Araucanía: prendas simples y resistentes que aguantan la lluvia del sur y se ven bien de vuelta en la ciudad.</p>
-              <p>Quien la lleva es parte del comienzo de la marca.</p>
-              <ul class="x-fd__facts">
-                <li><span>Edición</span><b>Limitada y numerada</b></li>
-                <li><span>Etiqueta</span><b>Founders 001 · La Araucanía</b></li>
-                <li><span>Despacho</span><b>A todo Chile</b></li>
-              </ul>
-            </div>
+            <a class="x-btn" href="#/coleccion">Ver colección</a>
           </div>
-          <div class="x-fd__list" id="foundersList">
-            <article class="x-fx" data-pname="Polerón Core 001">
-              <figure class="x-fx__media">
-                <picture>
-                  <source type="image/webp" srcset="founders-poleron-640.webp 640w, founders-poleron-1200.webp 1200w" sizes="(min-width: 900px) 58vw, 100vw" />
-                  <img src="founders-poleron-1200.jpg" srcset="founders-poleron-640.jpg 640w, founders-poleron-1200.jpg 1200w" sizes="(min-width: 900px) 58vw, 100vw" width="1200" height="1490" alt="Persona con el Polerón Core 001 negro entre araucarias, frente a un volcán nevado" loading="lazy" decoding="async" />
-                </picture>
-              </figure>
-              <div class="x-fx__body">
-                <span class="x-fx__idx" aria-hidden="true">01</span>
-                <p class="x-eyebrow">La capa de todos los días</p>
-                <h3>Polerón Core 001</h3>
-                <p class="x-fx__desc" data-f="desc"></p>
-                <p class="x-fx__meta"><span class="x-fx__price" data-f="price"></span><span class="x-fx__stock" data-f="stock"></span></p>
-                <div class="x-fx__ctas"><button class="x-btn" type="button" data-f="buy" hidden>Comprar</button></div>
-                <div class="x-fx__thumb" data-f="thumb"></div>
-              </div>
-            </article>
-            <article class="x-fx x-fx--rev" data-pname="Polera Core 001">
-              <figure class="x-fx__media">
-                <picture>
-                  <source type="image/webp" srcset="founders-polera-640.webp 640w, founders-polera-1200.webp 1200w" sizes="(min-width: 900px) 58vw, 100vw" />
-                  <img src="founders-polera-1200.jpg" srcset="founders-polera-640.jpg 640w, founders-polera-1200.jpg 1200w" sizes="(min-width: 900px) 58vw, 100vw" width="1200" height="1490" alt="Persona con la Polera Core 001 arena caminando junto a una laguna entre araucarias" loading="lazy" decoding="async" />
-                </picture>
-              </figure>
-              <div class="x-fx__body">
-                <span class="x-fx__idx" aria-hidden="true">02</span>
-                <p class="x-eyebrow">Del sendero a la ciudad</p>
-                <h3>Polera Core 001</h3>
-                <p class="x-fx__desc" data-f="desc"></p>
-                <p class="x-fx__meta"><span class="x-fx__price" data-f="price"></span><span class="x-fx__stock" data-f="stock"></span></p>
-                <div class="x-fx__ctas"><button class="x-btn" type="button" data-f="buy" hidden>Comprar</button></div>
-                <div class="x-fx__thumb" data-f="thumb"></div>
-              </div>
-            </article>
-            <article class="x-fx x-fx--wide" data-pname="Jockey Founders">
-              <figure class="x-fx__media">
-                <picture>
-                  <source type="image/webp" srcset="campaign-jockey-640.webp 640w, campaign-jockey-1200.webp 1200w" sizes="(min-width: 900px) 66vw, 100vw" />
-                  <img src="campaign-jockey-1200.jpg" srcset="campaign-jockey-640.jpg 640w, campaign-jockey-1200.jpg 1200w" sizes="(min-width: 900px) 66vw, 100vw" width="1200" height="805" alt="Persona con el Jockey Founders verde oliva mirando un valle de araucarias y un volcán" loading="lazy" decoding="async" />
-                </picture>
-              </figure>
-              <div class="x-fx__body">
-                <span class="x-fx__idx" aria-hidden="true">03</span>
-                <p class="x-eyebrow">Sol de altura</p>
-                <h3>Jockey Founders</h3>
-                <p class="x-fx__desc" data-f="desc"></p>
-                <p class="x-fx__meta"><span class="x-fx__price" data-f="price"></span><span class="x-fx__stock" data-f="stock"></span></p>
-                <div class="x-fx__ctas"><button class="x-btn" type="button" data-f="buy" hidden>Comprar</button></div>
-                <div class="x-fx__thumb" data-f="thumb"></div>
-              </div>
-            </article>
-            <article class="x-fx x-fx--rev" data-pname="Beanie Araucaria">
-              <figure class="x-fx__media">
-                <picture>
-                  <source type="image/webp" srcset="campaign-beanie-640.webp 640w, campaign-beanie-1200.webp 1200w" sizes="(min-width: 900px) 58vw, 100vw" />
-                  <img src="campaign-beanie-1200.jpg" srcset="campaign-beanie-640.jpg 640w, campaign-beanie-1200.jpg 1200w" sizes="(min-width: 900px) 58vw, 100vw" width="1200" height="1009" alt="Persona con el Beanie Araucaria negro en una cresta nevada frente a un volcán" loading="lazy" decoding="async" />
-                </picture>
-              </figure>
-              <div class="x-fx__body">
-                <span class="x-fx__idx" aria-hidden="true">04</span>
-                <p class="x-eyebrow">Para el frío de las cumbres</p>
-                <h3>Beanie Araucaria</h3>
-                <p class="x-fx__desc" data-f="desc"></p>
-                <p class="x-fx__meta"><span class="x-fx__price" data-f="price"></span><span class="x-fx__stock" data-f="stock"></span></p>
-                <div class="x-fx__ctas"><button class="x-btn" type="button" data-f="buy" hidden>Comprar</button></div>
-                <div class="x-fx__thumb" data-f="thumb"></div>
-              </div>
-            </article>
-          </div>
-          <div class="x-wrap x-fd__end"><a class="x-btn x-btn--ghost" href="#/coleccion">Ver todo el catálogo</a></div>
         </section>
 
         <div class="vk-topo" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path pathLength="1" d="M0 29.5 L60 40.9 L120 46.1 L180 43.9 L240 38.4 L300 35.2 L360 37.1 L420 41.2 L480 41.7 L540 35.0 L600 23.4 L660 13.1 L720 9.8 L780 14.1 L840 21.4 L900 25.7 L960 24.8 L1020 21.9 L1080 22.5 L1140 29.8 L1200 40.9 L1260 49.5 L1320 50.3 L1380 43.7 L1440 34.8"/><path pathLength="1" d="M0 51.1 L60 55.3 L120 51.9 L180 45.2 L240 41.2 L300 42.3 L360 45.6 L420 45.4 L480 38.4 L540 27.0 L600 17.7 L660 15.8 L720 21.5 L780 29.9 L840 34.9 L900 34.5 L960 31.9 L1020 32.9 L1080 40.0 L1140 50.4 L1200 57.7 L1260 57.0 L1320 49.0 L1380 39.3 L1440 33.7"/><path pathLength="1" d="M0 63.8 L60 59.0 L120 51.2 L180 46.4 L240 46.9 L300 49.6 L360 49.0 L420 41.9 L480 31.1 L540 23.0 L600 22.6 L660 29.7 L720 39.1 L780 44.6 L840 44.4 L900 42.1 L960 43.0 L1020 49.7 L1080 59.2 L1140 65.1 L1200 62.8 L1260 53.6 L1320 43.2 L1380 37.5 L1440 37.9"/><path pathLength="1" class="vk-hot" d="M0 65.3 L60 56.4 L120 51.0 L180 51.1 L240 53.5 L300 52.7 L360 45.9 L420 35.9 L480 29.1 L540 30.3 L600 38.7 L660 48.9 L720 54.7 L780 54.5 L840 52.0 L900 52.6 L960 58.8 L1020 67.2 L1080 71.6 L1140 67.9 L1200 57.6 L1260 46.7 L1320 41.1 L1380 42.1 L1440 45.3"/></svg></div>
@@ -1545,7 +1485,7 @@
                 <p class="x-eyebrow">Territorio Volkarra · 38°S 72°W</p>
                 <h2 class="x-h" id="terrH">Donde se <em>prueba</em> cada prenda</h2>
               </div>
-              <p class="vk-terr__lead">Desde Victoria, nuestra casa base, salimos a los parques y volcanes de La Araucanía. Toca un punto del mapa para ver qué te espera y qué prenda llevar.</p>
+              <p class="vk-terr__lead">Desde Victoria salimos a los parques y volcanes de La Araucanía. Toca un punto y mira qué llevar.</p>
             </div>
             <div class="vk-places" role="group" aria-label="Elegir lugar" id="vkPlaces"></div>
             <div class="vk-terr__grid">
@@ -1589,56 +1529,10 @@
               </div>
               <article class="vk-card" id="vkCard" aria-live="polite"></article>
             </div>
-            <ul class="vk-stats vk-rev" aria-label="La Araucanía en números">
-              <li><b data-count="3125">3.125<small>m</small></b><span>Volcán Llaima, el techo de Conguillío</span></li>
-              <li><b data-count="2847">2.847<small>m</small></b><span>Volcán Villarrica, sobre Pucón</span></li>
-              <li><b data-count="1460">1.460<small>msnm</small></b><span>Piedra del Águila, mirador de Nahuelbuta</span></li>
-              <li><b data-count="49">49<small>m</small></b><span>Caída del Salto del Malleco, Tolhuaca</span></li>
-            </ul>
-          </div>
+                      </div>
         </section>
         <div class="vk-topo vk-topo--dark" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path pathLength="1" d="M0 36.2 L60 31.7 L120 32.5 L180 35.0 L240 33.8 L300 26.3 L360 15.6 L420 8.3 L480 9.1 L540 17.0 L600 26.5 L660 31.6 L720 31.0 L780 28.7 L840 30.1 L900 37.1 L960 46.2 L1020 51.1 L1080 47.8 L1140 37.9 L1200 27.5 L1260 22.4 L1320 23.4 L1380 26.1 L1440 25.3"/><path pathLength="1" d="M0 36.0 L60 36.5 L120 38.9 L180 37.6 L240 30.4 L300 20.7 L360 14.8 L420 17.1 L480 26.3 L540 36.5 L600 41.8 L660 41.1 L720 38.6 L780 39.6 L840 45.9 L900 53.9 L960 57.3 L1020 52.5 L1080 41.7 L1140 31.0 L1200 26.2 L1260 27.7 L1320 31.0 L1380 30.9 L1440 25.8"/><path pathLength="1" d="M0 40.4 L60 42.9 L120 41.8 L180 35.2 L240 26.6 L300 22.2 L360 26.0 L420 36.3 L480 46.9 L540 52.1 L600 51.0 L660 48.0 L720 48.4 L780 53.9 L840 60.6 L900 62.7 L960 56.6 L1020 45.0 L1080 34.4 L1140 30.1 L1200 32.5 L1260 36.6 L1320 37.3 L1380 33.1 L1440 28.2"/><path pathLength="1" class="vk-hot" d="M0 47.2 L60 46.6 L120 40.8 L180 33.3 L240 30.3 L300 35.5 L360 46.7 L420 57.5 L480 62.3 L540 60.5 L600 56.8 L660 56.4 L720 61.0 L780 66.6 L840 67.3 L900 60.2 L960 48.2 L1020 37.9 L1080 34.5 L1140 37.8 L1200 43.0 L1260 44.5 L1320 41.2 L1380 37.3 L1440 38.4"/></svg></div>
-        <section class="x-sec x-camp" id="terreno" aria-labelledby="terrenoH">
-          <div class="x-wrap x-camp__head">
-            <p class="x-eyebrow">Campaña 01 · En terreno</p>
-            <h2 class="x-h" id="terrenoH">Explora <span>sin límites</span></h2>
-          </div>
-          <div class="x-lb" id="lookbook" role="list">
-            <figure class="x-lb__item" role="listitem" data-pname="Polerón Core 001">
-              <picture>
-                <source type="image/webp" srcset="lookbook-poleron-800.webp 800w, lookbook-poleron-1600.webp 1600w" sizes="(min-width: 900px) 60vw, 100vw" />
-                <img src="lookbook-poleron.jpg" srcset="lookbook-poleron-800.jpg 800w, lookbook-poleron.jpg 1600w" sizes="(min-width: 900px) 60vw, 100vw" width="1600" height="1073" alt="Polerón Volkarra en el Parque Conguillío al atardecer" loading="lazy" decoding="async" />
-              </picture>
-              <figcaption><p>Conguillío al atardecer</p><button class="x-btn x-btn--sm x-btn--ghost" type="button" hidden>Ver producto</button></figcaption>
-            </figure>
-            <figure class="x-lb__item" role="listitem" data-pname="Jockey Founders">
-              <picture>
-                <source type="image/webp" srcset="lookbook-jockey-800.webp 800w, lookbook-jockey-1600.webp 1600w" sizes="(min-width: 900px) 40vw, 100vw" />
-                <img src="lookbook-jockey.jpg" srcset="lookbook-jockey-800.jpg 800w, lookbook-jockey.jpg 1600w" sizes="(min-width: 900px) 40vw, 100vw" width="1600" height="1073" alt="Jockey Volkarra junto a una laguna entre araucarias" loading="lazy" decoding="async" />
-              </picture>
-              <figcaption><p>Lagunas entre araucarias</p><button class="x-btn x-btn--sm x-btn--ghost" type="button" hidden>Ver producto</button></figcaption>
-            </figure>
-            <figure class="x-lb__item" role="listitem" data-pname="Polera Core 001">
-              <picture>
-                <source type="image/webp" srcset="lookbook-polera-800.webp 800w, lookbook-polera-1600.webp 1600w" sizes="(min-width: 900px) 40vw, 100vw" />
-                <img src="lookbook-polera.jpg" srcset="lookbook-polera-800.jpg 800w, lookbook-polera.jpg 1600w" sizes="(min-width: 900px) 40vw, 100vw" width="1600" height="1073" alt="Polera Volkarra en un sendero de bosque nativo" loading="lazy" decoding="async" />
-              </picture>
-              <figcaption><p>Senderos de bosque nativo</p><button class="x-btn x-btn--sm x-btn--ghost" type="button" hidden>Ver producto</button></figcaption>
-            </figure>
-            <figure class="x-lb__item" role="listitem" data-pname="Beanie Araucaria">
-              <picture>
-                <source type="image/webp" srcset="lookbook-beanie-800.webp 800w, lookbook-beanie-1600.webp 1600w" sizes="(min-width: 900px) 60vw, 100vw" />
-                <img src="lookbook-beanie.jpg" srcset="lookbook-beanie-800.jpg 800w, lookbook-beanie.jpg 1600w" sizes="(min-width: 900px) 60vw, 100vw" width="1600" height="1073" alt="Beanie Volkarra en un mirador frente a un volcán" loading="lazy" decoding="async" />
-              </picture>
-              <figcaption><p>Miradores de volcán</p><button class="x-btn x-btn--sm x-btn--ghost" type="button" hidden>Ver producto</button></figcaption>
-            </figure>
-          </div>
-          <div class="x-wrap x-camp__line">
-            <p class="x-camp__big">Desde el sur,<br />hacia cualquier lugar.</p>
-            <p class="x-camp__sig">Volkarra — Nacida en La Araucanía</p>
-          </div>
-        </section>
-
+        
         <section class="x-story" id="nosotros" aria-labelledby="storyH">
           <div class="x-story__hero">
             <picture>
@@ -1651,63 +1545,20 @@
             </div>
           </div>
           <div class="x-wrap x-story__body">
-            <p class="x-story__big">Volkarra nace de caminar los senderos y volcanes del sur de&nbsp;Chile.</p>
             <div class="x-story__text">
-              <p>Hacemos ropa simple, resistente y hecha para el terreno: prendas que aguantan la lluvia de La Araucanía y se ven bien de vuelta en la ciudad.</p>
-              <p>Negro volcán, arena, oliva de bosque y un toque de naranjo: los colores del paisaje donde nace la marca.</p>
+              <p>Volkarra nace de caminar los senderos y volcanes del sur de Chile. Hacemos ropa simple y resistente: aguanta la lluvia de La Araucanía y se ve bien de vuelta en la ciudad.</p>
             </div>
-          </div>
-          <div class="x-wrap">
-            <ol class="x-story__pillars">
-              <li><span>01</span><h3>Origen</h3><p>Victoria, Región de La Araucanía. Tierra de volcanes, araucarias y lluvia del sur, a 38° de latitud sur.</p></li>
-              <li><span>02</span><h3>Terreno</h3><p>Cada prenda se piensa para el sendero: simple, resistente y fácil de llevar del cerro a la ciudad.</p></li>
-              <li><span>03</span><h3>Comienzo</h3><p>Founders 001 es el primer capítulo de una marca outdoor propia, hecha desde el sur de Chile.</p></li>
-            </ol>
-            <div class="x-story__sign"><img src="logo-volkarra-oscuro-480.png" alt="Logo Volkarra" width="200" height="102" loading="lazy" decoding="async" /><a class="x-btn x-btn--ghost" href="#/founders">Conoce Founders 001</a></div>
           </div>
         </section>
 
         <div class="vk-topo" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path pathLength="1" d="M0 26.8 L60 20.0 L120 11.8 L180 8.4 L240 13.3 L300 24.1 L360 34.5 L420 39.0 L480 37.4 L540 34.3 L600 35.0 L660 40.6 L720 46.9 L780 47.9 L840 40.9 L900 29.0 L960 18.8 L1020 15.4 L1080 18.4 L1140 22.6 L1200 23.1 L1260 18.9 L1320 14.4 L1380 15.4 L1440 23.9"/><path pathLength="1" d="M0 25.9 L60 18.9 L120 16.9 L180 23.1 L240 34.7 L300 45.1 L360 49.1 L420 46.7 L480 42.9 L540 42.8 L600 47.4 L660 52.5 L720 52.3 L780 44.4 L840 32.2 L900 22.5 L960 20.0 L1020 24.0 L1080 29.3 L1140 30.6 L1200 27.3 L1260 23.8 L1320 25.7 L1380 34.7 L1440 46.7"/><path pathLength="1" d="M0 26.8 L60 26.2 L120 33.4 L180 45.5 L240 55.6 L300 58.8 L360 55.5 L420 50.7 L480 49.8 L540 53.4 L600 57.5 L660 56.2 L720 47.6 L780 35.5 L840 26.5 L900 25.2 L960 30.5 L1020 36.8 L1080 38.9 L1140 36.3 L1200 33.7 L1260 36.2 L1320 45.4 L1380 56.8 L1440 63.9"/><path pathLength="1" class="vk-hot" d="M0 36.0 L60 44.1 L120 56.2 L180 65.8 L240 68.0 L300 63.5 L360 57.7 L420 55.9 L480 58.7 L540 61.9 L600 59.8 L660 50.9 L720 39.1 L780 31.1 L840 31.2 L900 37.8 L960 45.1 L1020 47.9 L1080 45.9 L1140 43.8 L1200 46.7 L1260 55.7 L1320 66.4 L1380 72.1 L1440 69.5"/></svg></div>
-        <section class="x-sec" id="equipo" aria-labelledby="equipoH">
-          <div class="x-wrap">
-            <div class="x-quizcta">
-              <div>
-                <p class="x-eyebrow">Quiz · 3 preguntas</p>
-                <h2 class="x-h" id="equipoH">Encuentra tu equipo u outfit</h2>
-                <p class="x-muted">Cuéntanos qué vas a hacer y qué clima esperas. Te armamos el equipo con lo que hay en la tienda.</p>
-              </div>
-              <div class="x-quizcta__acts">
-                <button class="x-btn" type="button" id="quizBtn">Empezar el quiz</button>
-                <button class="x-btn x-btn--ghost" type="button" id="quizResume" hidden>Ver mi resultado</button>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="x-sec" id="instagram" aria-labelledby="igH">
-          <div class="x-wrap">
-            <div class="x-sec__head">
-              <div>
-                <p class="x-eyebrow">Comunidad en terreno</p>
-                <h2 class="x-h" id="igH">Síguenos <span class="x-ighandle">@volkarra.outdoor</span></h2>
-              </div>
-              <a class="x-btn x-btn--ghost x-iglink" href="https://instagram.com/volkarra.outdoor" target="_blank" rel="noopener noreferrer">Seguir en Instagram</a>
-            </div>
-            <div class="x-ig" id="igGrid">
-              <a class="x-iglink" href="https://instagram.com/volkarra.outdoor" target="_blank" rel="noopener noreferrer" aria-label="Ver en Instagram: Conguillío al atardecer"><img src="lookbook-poleron-800.jpg" alt="" width="800" height="537" loading="lazy" decoding="async" /></a>
-              <a class="x-iglink" href="https://instagram.com/volkarra.outdoor" target="_blank" rel="noopener noreferrer" aria-label="Ver en Instagram: Lagunas entre araucarias"><img src="lookbook-jockey-800.jpg" alt="" width="800" height="537" loading="lazy" decoding="async" /></a>
-              <a class="x-iglink" href="https://instagram.com/volkarra.outdoor" target="_blank" rel="noopener noreferrer" aria-label="Ver en Instagram: Senderos de bosque nativo"><img src="lookbook-polera-800.jpg" alt="" width="800" height="537" loading="lazy" decoding="async" /></a>
-              <a class="x-iglink" href="https://instagram.com/volkarra.outdoor" target="_blank" rel="noopener noreferrer" aria-label="Ver en Instagram: Miradores de volcán"><img src="lookbook-beanie-800.jpg" alt="" width="800" height="537" loading="lazy" decoding="async" /></a>
-            </div>
-          </div>
-        </section>
-
+        
         <section class="x-sec" id="contacto" aria-labelledby="contactoH">
           <div class="x-wrap x-contactgrid">
             <div class="x-contactinfo">
               <p class="x-eyebrow">Contacto</p>
               <h2 class="x-h" id="contactoH">Hablemos</h2>
-              <p class="x-muted">¿Dudas con una talla, un pedido o un cambio? Escríbenos y te respondemos.</p>
+              <p class="x-muted">¿Dudas con una talla, un pedido o un cambio? Escríbenos.</p>
               <ul class="x-contactlist">
                 <li><span>Instagram</span><a class="x-link x-iglink" href="https://instagram.com/volkarra.outdoor" target="_blank" rel="noopener noreferrer">@volkarra.outdoor</a></li>
                 <li><span>Mensajes</span><span id="waContact"></span></li>
@@ -1716,9 +1567,8 @@
             </div>
             <div class="x-news">
               <div data-mod="newsletter">
-              <p class="x-eyebrow">Comunidad</p>
-              <h2 class="x-h">Únete a la comunidad Volkarra</h2>
-              <p class="x-muted">Lanzamientos, preventas y salidas a terreno. Sin spam.</p>
+              <h3 class="vk-newsh">Novedades por correo</h3>
+              <p class="x-muted">Lanzamientos y preventas. Sin spam.</p>
               <form class="x-form" id="newsForm" novalidate>
                 <input class="x-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
                 <div class="x-row">
@@ -2038,7 +1888,6 @@
           <a href="#/">Inicio</a>
           <a href="#/founders">Founders 001</a>
           <a href="#/coleccion">Catálogo</a>
-          <a href="#/terreno">Lookbook</a>
           <a href="#/territorio">Territorio</a>
           <a href="#/nosotros">Nuestra historia</a>
           <a href="#/contacto">Contacto</a>
@@ -2392,10 +2241,10 @@ function applyExtras() {
     img.classList.remove('x-kb');
   } else img.classList.add('x-kb');
   const handle = igHandle('instagram' in ex ? ex.instagram : 'volkarra.outdoor');
-  $('#instagram').hidden = !handle;
+  const igSec = $('#instagram'); if (igSec) igSec.hidden = !handle; // sección quitada del inicio
   if (handle) {
     document.querySelectorAll('.x-iglink').forEach((a) => (a.href = 'https://instagram.com/' + handle));
-    $('.x-ighandle').textContent = '@' + handle;
+    const igH = $('.x-ighandle'); if (igH) igH.textContent = '@' + handle;
   }
   renderLookbook();
   waSync();
@@ -2410,6 +2259,7 @@ function freeShip() {
 }
 function renderLookbook() {
   const box = $('#lookbook'), list = extras().lookbook;
+  if (!box) return; // lookbook quitado del inicio
   if (Array.isArray(list) && list.some((it) => it && safeUrl(it.image)) && !box.dataset.custom) {
     box.dataset.custom = '1'; box.textContent = '';
     const tiles = [...document.querySelectorAll('#igGrid img')];
@@ -2607,7 +2457,8 @@ function renderCats(cats) {
 const UI = { size: null, avail: false, sort: 'featured' };
 const SIZE_ORDER = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
 const sizeRank = (s) => { const i = SIZE_ORDER.indexOf(String(s).trim().toUpperCase()); return i < 0 ? 99 : i; };
-const FOUNDERS = [...document.querySelectorAll('#foundersList .x-fx')].map((a) => a.dataset.pname);
+// nombres Founders fijos (el editorial largo se quitó del inicio)
+const FOUNDERS = ['Polerón Core 001', 'Polera Core 001', 'Jockey Founders', 'Beanie Araucaria'];
 const isFounders = (p) => FOUNDERS.some((n) => norm(n) === norm(p && p.name));
 function availText(p) {
   const s = totalStock(p);
@@ -4133,7 +3984,7 @@ function renderQuiz(root) {
     loadProducts().then(() => { if (S.loaded) renderQuiz(root); });
     return;
   }
-  Q.done = true; $('#quizResume').hidden = false;
+  Q.done = true; if ($('#quizResume')) $('#quizResume').hidden = false;
   const lbl = (k) => { const st = QUIZ.find((s) => s.key === k); const o = st && st.opts.find((x) => x.v === Q.a[k]); return o ? o.l : ''; };
   const title = h('h2', { tabindex: '-1', text: 'Tu equipo para ' + lbl('act') + ' con ' + lbl('clima') });
   const restart = h('button', { type: 'button', class: 'x-btn x-btn--ghost', text: 'Volver a empezar', onclick: () => { Q.step = 0; Q.a = {}; renderQuiz(root); } });
@@ -4175,8 +4026,9 @@ function renderQuiz(root) {
   root.append(msg, h('div', { class: 'x-quiz__acts' }, main, restart));
   requestAnimationFrame(() => title.focus({ preventScroll: true }));
 }
-$('#quizBtn').addEventListener('click', () => openQuiz(false));
-$('#quizResume').addEventListener('click', () => { Q.step = QUIZ.length; openQuiz(true); });
+// quiz sin bloque en el inicio: solo engancha si existe
+if ($('#quizBtn')) $('#quizBtn').addEventListener('click', () => openQuiz(false));
+if ($('#quizResume')) $('#quizResume').addEventListener('click', () => { Q.step = QUIZ.length; openQuiz(true); });
 
 // init
 window.addEventListener('hashchange', route);
